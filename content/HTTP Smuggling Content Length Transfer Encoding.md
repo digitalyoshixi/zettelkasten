@@ -5,6 +5,10 @@ tags:
 aliases:
   - CLTE
   - TECL
+  - CL.TE
+  - TE.CL
+  - TE.TE
+  - TETE
 ---
 Abusing discrepancies between front end and back end servers handling of both:
 - [[Content-Length]]

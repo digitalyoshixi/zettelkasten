@@ -10,6 +10,7 @@ cssclasses:
 ---
 Abusing [[HTTP 1.1]] and [[HTTP 2.0]] issues to change the size of each request. 
 ![[HTTP Smuggling-20261129175328078.webp]]
+![[HTTP Smuggling-20261129185517500.webp]]
 ![[HTTP Smuggling-20261129175414850.webp]]
 # Detecting
 1. Enable non-printable characters in burp suite
@@ -40,3 +41,5 @@ X
 - [[HTTP Smuggling Content Length Transfer Encoding]]
 - [[Content Length 0 Desync]]
 - [[Expect Header Desync Attack]]
+# Labs
+- [[Burp Suite CLTE Request Smuggling Lab]]
