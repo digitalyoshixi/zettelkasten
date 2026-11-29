@@ -17,5 +17,6 @@ A [[Forgery Attack]] in [[Web Security]] wherein an attacker forces a server to 
 - [[SSRF Cloud Bypass Technique]]
 - [[SSRF Redirection Bypass Technique]]
 - [[SSRF Whitelist Bypass Technique]]
+- [[At Sign SSRF]]
 # Mitigation
 - Use [[Whitelist]] of IPs with strict regex
