@@ -22,6 +22,9 @@ Servers often disagree on behavior if both are present:
 # CL.TE
 - Front-end sees Content-Length
 - Back-end sees Transfer-Encoding
+### Tips
+- Make sure the initial requests content length contains everything in its body
+- Make sure the first transfer encoding chunk starts with 0 and the payload after that is the second request to be sent
 ### Example
 ```
 POST / HTTP/1.1

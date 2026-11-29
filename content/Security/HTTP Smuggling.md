@@ -33,6 +33,12 @@ Transfer-Encoding: chunked
 \r\n
 X
 ```
+# Tips
+### CLTE
+- Make sure the initial requests content length contains everything in its body
+- Make sure the first transfer encoding chunk starts with 0 and the payload after that is the second request to be sent
+### TECL
+- 
 # Attacks
 ```
 /?search=test%0d%0aSet-Cookie:%20csrfKey=YOUR-KEY%3b%20SameSite=None
@@ -43,3 +49,5 @@ X
 - [[Expect Header Desync Attack]]
 # Labs
 - [[Burp Suite CLTE Request Smuggling Lab]]
+- [[Burp Suite TECL Request Smuggling Lab]]
+- [[Burp Suite CLTE Admin Page Request Smuggling Lab]]
