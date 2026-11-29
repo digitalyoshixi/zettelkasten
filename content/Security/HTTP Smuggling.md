@@ -38,16 +38,20 @@ X
 - Make sure the initial requests content length contains everything in its body
 - Make sure the first transfer encoding chunk starts with 0 and the payload after that is the second request to be sent
 ### TECL
-- 
+- Make the initial request's content length the 4 (or 5) bytes representing the line of the first TE chunk length
+- Make the first TE chunk the smuggled request, the body is the request body omitting the last \r\n 
+- Make the last TE chunk size 0 with two \r\n 
 # Attacks
 ```
 /?search=test%0d%0aSet-Cookie:%20csrfKey=YOUR-KEY%3b%20SameSite=None
 ```
 - [[CRLF Injection CSRF Example]]
 - [[HTTP Smuggling Content Length Transfer Encoding]]
+- [[HTTP Smuggling Revealing Front End Header Rewrites]]
 - [[Content Length 0 Desync]]
 - [[Expect Header Desync Attack]]
 # Labs
 - [[Burp Suite CLTE Request Smuggling Lab]]
 - [[Burp Suite TECL Request Smuggling Lab]]
 - [[Burp Suite CLTE Admin Page Request Smuggling Lab]]
+- [[Burp Suite TECL Admin Page Request Smuggling Lab]]
