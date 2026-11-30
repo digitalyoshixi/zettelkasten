@@ -14,6 +14,8 @@ Most commonly used for securing websites in [[Hyper Text Transfer Protocol Secur
 - [[TLS 1.1]] (insecure)
 - [[TLS 1.2]]
 - [[TLS 1.3]]
+# Concepts
+- [[TLS Client Authentication]]
 # Vulnerabilities
 - [[Padding Oracle On Downgraded Legacy Encryption]]
 - [[Browser Exploit Against SSL TLS]]

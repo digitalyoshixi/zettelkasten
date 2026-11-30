@@ -55,3 +55,4 @@ X
 - [[Burp Suite TECL Request Smuggling Lab]]
 - [[Burp Suite CLTE Admin Page Request Smuggling Lab]]
 - [[Burp Suite TECL Admin Page Request Smuggling Lab]]
+- [[Burp Suite Front End Rewrite Revealing Lab]]
