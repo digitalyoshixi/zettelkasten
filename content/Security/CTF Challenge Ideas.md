@@ -2,6 +2,12 @@
 tags:
   - security
 ---
+# Computer That can Feel
+- Your AI slop bores me inspired
+# PokeMMO
+- Race condition in a webgl mmo game starting signup bonus
+# GodotGame
+- Use godot reverse engineering tools, recompile game to beat hashing algorithm assertions
 # Catbird-cloud
 - Mass assignment via serialied data
 # URL Shortener

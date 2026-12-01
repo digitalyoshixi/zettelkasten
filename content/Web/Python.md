@@ -25,6 +25,7 @@ Python is a bytecode virtual machine. You can see the [[Python Bytecode]] and ex
 - [[Python Pipe Shellcode]]
 - [[Python Convert Hexstring to ASCII Stirng]]
 - [[Python Format Specifier String]]
+- [[Python Split Multiple Delimiters]]
 # Libraries
 - [[Python os]]
 - [[Sci-kit Learn]]
