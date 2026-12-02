@@ -45,6 +45,7 @@ aliases:
 - [[Host Header Injection Vulnerability]]
 - [[User Enumeration]]
 - [[GraphQL|GraphQL Security]]
+- [[Dangling Markup]]
 # Concepts
 - [[Same Origin Policy]]
 - [[Basic Authentication]]
