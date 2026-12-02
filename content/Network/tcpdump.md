@@ -4,7 +4,7 @@ tags:
 ---
 # Capture Port
 ```
-tcpdump -i et0 port 21
+tcpdump -i eth0 port 21
 ```
 # Dump `en0` to file
 ```

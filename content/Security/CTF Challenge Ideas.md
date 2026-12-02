@@ -2,6 +2,8 @@
 tags:
   - security
 ---
+# Changing Icons
+- Data exfiltration from the title of a html page
 # Computer That can Feel
 - Your AI slop bores me inspired
 # PokeMMO
