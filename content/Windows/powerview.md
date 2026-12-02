@@ -21,6 +21,10 @@ Get-DomainGroup -LDAPFilter "(objectSid=S-1-5-21-539254891-1587228472-219755335-
 ```
 powerview $USER:$PASSWORD@$DC
 ```
+# Connecting to LDAP Queries NTLM Hash
+```
+powerview $USER@$DC -H $USERHASH
+```
 # Connecting With WebUI
 ```
 powerview $USER:$PASSWORD@$DC --web
