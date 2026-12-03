@@ -23,6 +23,7 @@ Works with:
 1. Create a new computer account
 2. Modify `msDS-AllowedToActOnBehalfOfOtherIdentity` property of an object to allow RBCD from the new computer account
 3. Create a administrator [[Ticket Server|TGS]] using new computer account with kerberos targeting the DC using [[S4U2Self]]
+	1. Only works if domain admin is not part of `Protected Users` group and does not have `Account is sensitive and cannot be delegated` flag set
 4. Request administartor [[Ticket Server|TGS]] for target through [[S4U2Proxy]]
 5. You now have access to the DC
 # Attack
