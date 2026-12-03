@@ -84,6 +84,7 @@ Get-DomainDNSZone
 ```
 Add-DomainDNSRecord -ZoneName "local.catbird.net" -RecordName "danielrecord" -RecordAddress "10.0.0.55"
 ```
+Better to use [[bloodyAD]]
 ### Get DNS Record
 ```
 Get-DomainDNSRecord -ZoneName "local.catbird.net" -Identity "danielrecord"
