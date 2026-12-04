@@ -42,7 +42,7 @@ aliases:
 - [[HTTP Parameter Pollution via Web Routes]]
 - [[HTTP Parameter Pollution via Backend JSON]]
 - [[Burp Suite Backslash Powered Scanner]]
-# Cache Exploitation
+# Cache Deception
 - [[Path Mapping Cache Deception]]
 - [[Delimiter Cache Deception]]
 - [[Decoding Cache Deception]]
@@ -166,4 +166,14 @@ aliases:
 - [[Deserialzation Gadget Chain]]
 ##### Ruby
 - [[Ruby 3 Deserialization Gadget Chain]]
-
+# SSTI
+- [[Server Side Template Injection|SSTI]]
+	- [[Jinja Template]]
+	- [[Twig Template]]
+	- [[Tornado Template]]
+	- [[ERB]]
+	- [[Freemarker]]
+	- [[Handlebars]]
+	- [[Django Template Language]]
+# Cache Poisoning
+- [[Web Cache Poisoning]]

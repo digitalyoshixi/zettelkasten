@@ -13,12 +13,17 @@ def ping():
     return f"<pre>{output}</pre>"
 ```
 # Chaining Commands
-- `;` run another command after
 - `&` run another command after
 - `&&` run another command if first command works
 - `||` run another command if first command fails
-- `$(cmd)` [[Subshell]]
 - `?` acts as a wildcard for a single character
+### Unix Only
+- `;` run another command after
+- `0x0a` or `\n`
+- `$(cmd)` or \` for   [[Subshell]]
+# Detection
+- Try any of the chains
+- Check blind command injection `& ping -c 10 127.0.0.1 &`
 # Useful Commands
 ### Linux
 - `whoami`
@@ -32,5 +37,9 @@ def ping():
 - `ipconfig /all`
 - `netstat -an`
 - `tasklist`
+# Techniques
+- [[OS Command Ping Time Delay]]
+- [[OS Command Injection File Redirection]]
+- [[OS Command OAST Exfiltration]]
 # Writeups
 - https://ctftime.org/writeup/40900
