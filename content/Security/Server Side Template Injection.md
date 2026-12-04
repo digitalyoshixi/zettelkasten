@@ -21,4 +21,7 @@ Otherwise, try `<%=foobar%>`
 # Templates
 - [[Jinja Template]]
 - [[Twig Template]]
+- [[Tornado Template]]
 - [[ERB]]
+- [[Freemarker]]
+- [[Handlebars]]
