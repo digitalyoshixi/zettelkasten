@@ -2,6 +2,8 @@
 tags:
   - security
 ---
+# Bones Bones
+- User data is used in cookies
 # Changing Icons
 - Data exfiltration from the title of a html page
 # Computer That can Feel

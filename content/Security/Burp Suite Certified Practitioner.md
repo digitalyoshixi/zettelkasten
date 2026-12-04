@@ -7,6 +7,11 @@ aliases:
 ---
 # Notes
 - Use `location` rather than `window.location`
+- Try headers:
+	- `X-Forwarded-Host`
+	- [[X-Forwarded-Scheme]]
+	- `X-Forwarded-For`
+- Keep the JS filters off, so you can inspect JS
 # Recon
 - [[PHP Source Code From Backups]]
 # SQLI
