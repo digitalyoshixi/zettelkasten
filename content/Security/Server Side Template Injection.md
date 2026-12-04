@@ -25,3 +25,4 @@ Otherwise, try `<%=foobar%>`
 - [[ERB]]
 - [[Freemarker]]
 - [[Handlebars]]
+- [[Django Template Language]]
