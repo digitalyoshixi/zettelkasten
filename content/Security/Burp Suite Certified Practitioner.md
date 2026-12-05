@@ -13,6 +13,7 @@ aliases:
 	- `X-Forwarded-For`
 - Keep the JS filters off, so you can inspect JS
 - `Origin` is often used as cache busting
+- Toggle off Update Host Header to match target for [[Host Header Injection Vulnerability]]
 # Recon
 - [[PHP Source Code From Backups]]
 # SQLI

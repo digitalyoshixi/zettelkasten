@@ -17,6 +17,9 @@ Commonly starts caching based off # of requests sent.
 	1. You can run [[Param Miner]] guess parameters to find unkeyed inputs that cause changes in request response
 	2. Sometimes the cache buster is also reflected in output, this can be used instead
 3. Get response cached on the page the victim visits
+# Common Cache Key Headers
+- `Origin`
+- `User-Agent` (might have to get this from another XSS vector)
 # Techniques
 - [[Cache Buster]]
 - [[Pragma]]
@@ -24,5 +27,6 @@ Commonly starts caching based off # of requests sent.
 - [[Web Cache Poisoning by Cookie]]
 - [[Parameter Cloaking]]
 - [[FAT Get]]
+- [[URL Normalization]]
 # Tools
 - [[Param Miner]]

