@@ -12,6 +12,7 @@ Commonly starts caching based off # of requests sent.
 # Exploitation
 1. Find [[Cache Buster]]
 	1. You can run [[Param Miner]] guess parameters to find cache busters
+	2. You can often see cache buster if using [[Pragma]] that it is being used
 2. Find unkeyed inputs that reflect in output (can be used for [[Cross Site Scripting|XSS]], etc)
 	1. You can run [[Param Miner]] guess parameters to find unkeyed inputs that cause changes in request response
 	2. Sometimes the cache buster is also reflected in output, this can be used instead
@@ -21,5 +22,7 @@ Commonly starts caching based off # of requests sent.
 - [[Pragma]]
 - [[Web Cache Poisoning to XSS]]
 - [[Web Cache Poisoning by Cookie]]
+- [[Parameter Cloaking]]
+- [[FAT Get]]
 # Tools
 - [[Param Miner]]

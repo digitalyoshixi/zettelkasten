@@ -12,6 +12,7 @@ aliases:
 	- [[X-Forwarded-Scheme]]
 	- `X-Forwarded-For`
 - Keep the JS filters off, so you can inspect JS
+- `Origin` is often used as cache busting
 # Recon
 - [[PHP Source Code From Backups]]
 # SQLI
