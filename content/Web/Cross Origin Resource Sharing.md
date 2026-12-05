@@ -13,14 +13,18 @@ It is part of the [[Browser Origin Policy]].
    ![[Cross Origin Resource Sharing-20241013211520113.webp]]
    It must match the origin in the request, or it can be a wildcard `*` to allow sharing with any origin
 # CORS Testing
-1. Change [[Origin]] header to an arbitrary value or `True`
-2. If there are any known origins (i.e the site itself), try modifying origin header to modify it to find regex issues
+1. If no ACAO, all subdomains are trusted
+2. Change [[Origin]] header to an arbitrary value or `True`
+3. If there are any known origins (i.e the site itself), try modifying origin header to modify it to find regex issues
 	1. Whitelisted: `normalwebsite.com`
 	2. Try `hackernormalwebsite.com`
 	3. Try `normalwebsite.com.hackerwebsite.com`
-3. Change [[Origin]] header to `null`
+4. Change [[Origin]] header to `null`
+# Exploitation
+- Can only really be paired with XSS to send to your exploit server ([[CORS Access-Control-Allow-Credentials Exploit Payload]])
 # Guides
 - [[Allowing CORS in ExpressJS]]
+# Attacks
 - [[CORS Access-Control-Allow-Credentials Exploit Payload]]
 - [[CORS Access-Control-Allow-Origin Null Exploit Payload]]
 # Securing CORS

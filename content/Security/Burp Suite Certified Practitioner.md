@@ -15,6 +15,7 @@ aliases:
 - `Origin` is often used as cache busting
 - Toggle off Update Host Header to match target for [[Host Header Injection Vulnerability]]
 - For stored XSS, admin bot default will try and login with any login box like [[XSS Fake Login Box]]
+- Dont use [[Javascript Fetch]] for CORS, use [[XML HTTP Request]]
 # Recon
 - [[PHP Source Code From Backups]]
 # SQLI
@@ -185,3 +186,14 @@ aliases:
 	- [[Django Template Language]]
 # Cache Poisoning
 - [[Web Cache Poisoning]]
+- [[Cache Buster]]
+- [[Pragma]]
+- [[Web Cache Poisoning to XSS]]
+- [[Web Cache Poisoning by Cookie]]
+- [[Parameter Cloaking]]
+- [[FAT Get]]
+- [[URL Normalization]]
+# CORS
+- [[Cross Origin Resource Sharing|CORS]]
+- [[CORS Access-Control-Allow-Credentials Exploit Payload]]
+- [[CORS Access-Control-Allow-Origin Null Exploit Payload]]

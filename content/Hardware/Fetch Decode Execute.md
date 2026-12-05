@@ -5,6 +5,7 @@ tags:
   - programming
 ---
 A simple version of a CPU process.
+
 - **Fetch** instruction from memory
 	- Increase [[Program Counter Register]]
 - **Decode** the instruction to find out what emulator should do
