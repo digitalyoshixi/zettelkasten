@@ -7,3 +7,19 @@ A technique for SQLI that involves setting the next part of the query to be a co
 ```
 SELECT * FROM products WHERE category = 'Gifts'--' AND released = 1
 ```
+# Oracle
+```
+--comment
+```
+# Microsoft
+```
+--comment
+```
+# PostgresQL
+```
+--comment
+```
+# MySQL
+```
+#comment
+```
