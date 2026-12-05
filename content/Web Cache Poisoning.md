@@ -10,11 +10,15 @@ Common cache keys include parts of request like:
 Inputs not used in cache key are `unkeyed`
 Commonly starts caching based off # of requests sent.
 # Exploitation
-1. Find unkeyed inputs
-	1. You can run [[Param Miner]] guess parameters to find unkeyed inputs
-2. Create an input that creates a harmful response returned by backend (i.e [[Cross Site Scripting|XSS]])
-3. Get response cached
+1. Find [[Cache Buster]]
+	1. You can run [[Param Miner]] guess parameters to find cache busters
+2. Find unkeyed inputs that reflect in output (can be used for [[Cross Site Scripting|XSS]], etc)
+	1. You can run [[Param Miner]] guess parameters to find unkeyed inputs that cause changes in request response
+	2. Sometimes the cache buster is also reflected in output, this can be used instead
+3. Get response cached on the page the victim visits
 # Techniques
+- [[Cache Buster]]
+- [[Pragma]]
 - [[Web Cache Poisoning to XSS]]
 - [[Web Cache Poisoning by Cookie]]
 # Tools
