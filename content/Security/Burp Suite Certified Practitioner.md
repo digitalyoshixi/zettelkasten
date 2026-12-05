@@ -14,6 +14,7 @@ aliases:
 - Keep the JS filters off, so you can inspect JS
 - `Origin` is often used as cache busting
 - Toggle off Update Host Header to match target for [[Host Header Injection Vulnerability]]
+- Always start with Param miner to find parameters that are useful
 - For stored XSS, admin bot default will try and login with any login box like [[XSS Fake Login Box]]
 - Dont use [[Javascript Fetch]] for CORS, use [[XML HTTP Request]]
 # Recon
