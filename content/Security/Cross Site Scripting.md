@@ -128,3 +128,4 @@ window.URL.revokeObjectURL(url);
 - [[CSP Bypass by FormAction]]
 - [[Dangling Markup]]
 - [[Form Injection]]
+- [[XSS Fake Login Box]]
