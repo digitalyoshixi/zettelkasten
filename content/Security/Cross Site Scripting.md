@@ -30,6 +30,8 @@ A [[Security Vulnerability|Vulnerability]] that allows injection of javascript f
 - [[Browser Exploitaiton Framework XSS]]
 - [[Javascript Keylogger]]
 - [[HTML Smuggling Auto Download]]
+- [[Angular ng-app XSS]]
+- [[Eval XSS]]
 # Remediation
 - Disabling all javascript. May be unpleasant as most webpages require javascript to function
 - Setup input validation
