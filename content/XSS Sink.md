@@ -3,6 +3,7 @@ tags:
   - web
   - security
 ---
+Can be abused if [[XSS Source]]
 # List
 - https://github.com/Sivnerof/Sources-And-Sinks-Cheatsheet
 # eval Sink
@@ -22,7 +23,6 @@ Acts similar to `eval()`
 ```
 
 ```
-
 
 ```html
 <svg><animate onbegin=alert(1) attributeName=x dur=1s>
