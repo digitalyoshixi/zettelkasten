@@ -198,3 +198,5 @@ aliases:
 - [[Cross Origin Resource Sharing|CORS]]
 - [[CORS Access-Control-Allow-Credentials Exploit Payload]]
 - [[CORS Access-Control-Allow-Origin Null Exploit Payload]]
+# DOM Security
+- [[Web Message Manipulation]]
