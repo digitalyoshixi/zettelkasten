@@ -13,6 +13,10 @@ A [[Security Vulnerability|Vulnerability]] that allows injection of javascript f
 ```js
 <img src="x" onerror="alert('XSS')">
 ```
+# Eval Base64
+```js
+<img src="x" onerror="eval(atob("YOURBASE64HERE"))>
+```
 # Techniques
 - [[XSS Evasion Techniques]]
 - [[XSS Classic Img OnError]]

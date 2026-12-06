@@ -42,15 +42,14 @@ X
 - Make the first TE chunk the smuggled request, the body is the request body omitting the last \r\n 
 - Make the last TE chunk size 0 with two \r\n 
 # Attacks
-```
-/?search=test%0d%0aSet-Cookie:%20csrfKey=YOUR-KEY%3b%20SameSite=None
-```
 - [[CRLF Injection CSRF Example]]
 - [[HTTP Smuggling Content Length Transfer Encoding]]
 - [[HTTP Smuggling Revealing Front End Header Rewrites]]
+- [[HTTP Splitting]]
+- [[HTTP Smuggling On-Site Redirect to Open Redirect]]
+- [[Kettled HTTP Request]]
 - [[Content Length 0 Desync]]
 - [[Expect Header Desync Attack]]
-- [[HTTP Smuggling On-Site Redirect to Open Redirect]]
 # Labs
 - [[Burp Suite CLTE Request Smuggling Lab]]
 - [[Burp Suite TECL Request Smuggling Lab]]
@@ -60,3 +59,5 @@ X
 - [[Burp Suite Request Smuggling to Capture User Requests]]
 - [[Burp Suite H2CL Request Smuggling Lab]]
 - [[Burp Suite H2TE Request Smuggling Lab]]
+- [[Burp Suite HTTP2 Smuggling via CRLF Injection]]
+- [[Burp Suite HTTP2 Splitting via CRLF Injection]]
