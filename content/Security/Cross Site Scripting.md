@@ -21,6 +21,7 @@ A [[Security Vulnerability|Vulnerability]] that allows injection of javascript f
 - [[XSS Evasion Techniques]]
 - [[XSS Classic Img OnError]]
 - [[XSS Class Redirect]]
+- [[XSS SVG Onload OAST Exfiltration]]
 - [[XSS Websocket Hijacking]]
 - [[XSS Cookie Theft]]
 - [[XSS Local Storage]]
