@@ -50,6 +50,7 @@ X
 - [[HTTP Smuggling Revealing Front End Header Rewrites]]
 - [[Content Length 0 Desync]]
 - [[Expect Header Desync Attack]]
+- [[HTTP Smuggling On-Site Redirect to Open Redirect]]
 # Labs
 - [[Burp Suite CLTE Request Smuggling Lab]]
 - [[Burp Suite TECL Request Smuggling Lab]]
@@ -57,3 +58,5 @@ X
 - [[Burp Suite TECL Admin Page Request Smuggling Lab]]
 - [[Burp Suite Front End Rewrite Revealing Lab]]
 - [[Burp Suite Request Smuggling to Capture User Requests]]
+- [[Burp Suite H2CL Request Smuggling Lab]]
+- [[Burp Suite H2TE Request Smuggling Lab]]
