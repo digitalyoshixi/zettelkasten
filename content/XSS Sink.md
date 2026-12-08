@@ -12,7 +12,7 @@ eval(alert(1))
 ```
 # innerHTML Sink
 ```javascript
-document.getElementById('tt').innerHTML = `<img onerror='alert(1)' src='x'/>`;
+document.getElementById('tt').innerHTML = `<div><img onerror='alert(1)' src='x'/></div>`;
 ```
 # script.src Sink
 ```js
