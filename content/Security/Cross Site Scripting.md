@@ -44,6 +44,8 @@ You must also force them to focus on it with `#x` as a url fragment
 - [[XSS Replace Bypass]]
 - [[IFrame XSS Redirect]]
 - [[XSS By Canonical Link]]
+- [[XSS by Script Tag Escape]]
+- [[XSS Bypass by HTML Entities]]
 # Remediation
 - Disabling all javascript. May be unpleasant as most webpages require javascript to function
 - Setup input validation
