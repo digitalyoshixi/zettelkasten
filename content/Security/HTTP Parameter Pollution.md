@@ -18,7 +18,7 @@ Server then sends this request to backend
 GET /users/search?name=peter&publicProfile=true
 ```
 # Testing
-- Use query characters (`#`, `&`, `=`) and see if anything breaks
+- For all your parameters, try adding query characters (`#`, `&`, `=`) and see if anything breaks
 	- `#` [[Fragment Identifier]] truncates the request (make sure to url encode this)
 	- `&` [[URL Query Parameter]] to add new parameters (make sure to url encode this)
 - Try the same parameter twice. If it concatenates or does something weird in response it hints to 
