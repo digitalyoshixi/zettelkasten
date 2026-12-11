@@ -2,8 +2,11 @@
 tags:
   - security
 ---
+# Nosy Federation Central
+- Privileged surface area disclosure
+- Something always checks that you are valid
 # Bones Bones
-- User data is used in cookies
+- User data is used in cookies, you can forge a signature as well
 # Changing Icons
 - Data exfiltration from the title of a html page
 # Computer That can Feel
