@@ -10,7 +10,7 @@ Exploiting [[Templating Language]] engines that take user input to use for creat
 # Testing
 Try inputting:
 ```
-${{<%[%'"}}%\
+${{<%[%'"}}%\.
 ```
 See if an exception is raised
 Or
@@ -26,3 +26,5 @@ Otherwise, try `<%=foobar%>`
 - [[Freemarker]]
 - [[Handlebars]]
 - [[Django Template Language]]
+# Cheat Sheet
+https://www.cobalt.io/blog/a-pentesters-guide-to-server-side-template-injection-ssti
