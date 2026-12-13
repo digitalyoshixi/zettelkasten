@@ -49,3 +49,5 @@ module.exports = {
 ```
 - Entry contains a [[JSON]] of entrypoint javascript files to bundle
 - Output contains filename and path
+# Concepts
+- [[Webpack HTML and CSS Bundling Configuration]]
