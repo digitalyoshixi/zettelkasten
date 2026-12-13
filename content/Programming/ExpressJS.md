@@ -27,6 +27,7 @@ app.get('/', (req, res) => {
 ```
 # Concepts
 - [[Express app]]
+- [[Express Render HTML]]
 - [[app.use()]]
 - [[ExpressJS Router()]]
 - [[ExpressJS Response]]

@@ -2,6 +2,8 @@
 tags:
   - security
 ---
+# Death
+- Online tarot reader
 # Nosy Federation Central
 - Privileged surface area disclosure
 - Something always checks that you are valid
