@@ -32,3 +32,6 @@ CREATE TABLE profiles (
    ![[PostgreSQL-20240803141906100.webp|421]]
 # Other Methods to Setup
 - [[Supabase]]
+# Tips
+- [[PostGresQL List Users]]
+- [[PostGresQL List Databases]]
