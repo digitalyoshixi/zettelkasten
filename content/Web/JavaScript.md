@@ -33,6 +33,7 @@ A programming language used in [[Webapp|Webapps]] promoted for its:
 - [[Javascript apply]]
 - [[Javascript reduce]]
 - [[Javascript Template String]]
+- [[Javascript Path]]
 # Boilerplate
 ```js
 const apiUrl = "https://jsonplaceholder.typicode.com/users/1"; 
