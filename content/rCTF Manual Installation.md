@@ -36,6 +36,7 @@ divisions:
 9. `psql`
 10. `ALTER USER daniel with PASSWORD password123;`
 11. `createdb rctf`
+12. Modify the config file postgres configuration
 # Setup Redis
 1. `sudo pacman -S redis`
 2. `systemctl enable redis`
