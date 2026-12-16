@@ -16,3 +16,6 @@ Since NAT only has one public IP, anyone outside the network will not be able to
 # Dynamic NAT (DNAT)
 Instead of mapping to just one public IP, NAT can map devices in a [[Local Area Network|LAN]] to a pool of public IPs purchased from the [[Internet Service Provider|ISP]].
 This is better for speed.
+# Egress SNAT
+- Changes source IP and port when talking to the internet, This is to avoid conflicts with existing IPs.
+![[Network Address Translation-20261216175636171.webp]]
