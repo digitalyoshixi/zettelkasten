@@ -35,6 +35,7 @@ A high-performance language designed to be used for a website's backend.
 - [[Go Export]]
 - [[Go Mutex]]
 - [[Go iota]]
+- [[Go Context]]
 # Guides
 - [[Go Read File]]
 - [[Go HTTP Server]]
