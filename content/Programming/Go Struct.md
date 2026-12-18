@@ -4,6 +4,7 @@ tags:
   - programming
 aliases:
   - Go Anonymous Struct
+  - Go Struct Pointers
 ---
 ```go
 type Person struct {
