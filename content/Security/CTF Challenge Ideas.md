@@ -2,6 +2,8 @@
 tags:
   - security
 ---
+# UDS
+- Reng challenge that sets up [[Socket|Unix Domain Socket]] for gRPC IPC.
 # Death
 - Online tarot reader
 # Nosy Federation Central

@@ -2,6 +2,9 @@
 tags:
   - os
   - networking
+aliases:
+  - Unix Domain Socket
+  - UDS
 ---
 A socket [[Point-to-point Communication|Full Duplex]] [[File Descriptor]] that acts an endpoint for network communication. 
 Identified by [[IP Address]] + [[Port]]
