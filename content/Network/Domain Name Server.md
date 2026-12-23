@@ -16,3 +16,7 @@ Conventionally seen on port `udp/53`.
 - [[DNS Records]]
 - [[Secure DNS]]
 - [[DNS Filtering]]
+### Zones
+- [[DNS Root Domain]]
+- [[DNS Zone]]
+- [[Recursive Name Server]]
