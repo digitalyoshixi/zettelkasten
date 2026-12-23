@@ -10,6 +10,7 @@ It contains the content of a page.
 - [[HTML Tags]]
 - [[HTML Attributes]]
 - [[HTML Comment]]
+- [[HTML data attribute]]
 # HTML Boilerplate
 ```html
 <!DOCTYPE html>
