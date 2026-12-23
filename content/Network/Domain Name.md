@@ -4,6 +4,8 @@ tags:
 aliases:
   - Fully Qualified Domain Name
   - FQDN
+  - Domain
+cssclasses:
 ---
 A string representation of a [[Universal Resource Locator]] accessible by [[Hyper Text Transfer Protocol|HTTP]].
 You can purchase domain names from your ISP and pay annually to have them direct to your webserver.

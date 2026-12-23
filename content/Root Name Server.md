@@ -2,4 +2,4 @@
 tags:
   - networking
 ---
-A DNS name server for the [[DNS Zone]]
+A [[Authoritative Name Server]] name server for the [[Root Domain|DNS Root Domain]].

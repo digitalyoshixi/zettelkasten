@@ -2,7 +2,6 @@
 tags:
   - security
 ---
-A protocol used to secure existing [[Domain Name Server|DNS]] traffic. 
-Runs on `tcp/53` or `udp/53`
-Ensures each DNS packet is signed, creating a [[RRSIG]] record to prevent against attacks.
-Prevents [[DNS Cache Poisoning]]
+A protocol used to protect [[Recursive Name Server| DNS Resolver]] from caching malicious records by [[Digital Signature|Digitally Signing]] records using a [[RRSIG]] record.
+- Prevents [[DNS Cache Poisoning]]
+# Concepts

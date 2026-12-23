@@ -13,10 +13,20 @@ Conventionally seen on port `udp/53`.
 `1.0.0.1` - [[Cloudflare]] DNS
 `9.9.9.9` - [[Quad9]] DNS
 # Concepts
+- [[Domain Name]]
 - [[DNS Records]]
 - [[Secure DNS]]
 - [[DNS Filtering]]
+- [[DNSSEC]]
 ### Zones
-- [[DNS Root Domain]]
+- [[Root Domain]]
+- [[Top Level Domain]]
+- [[Domain]]
+- [[Subdomain]]
 - [[DNS Zone]]
+- [[DNS Zone File]]
+### Resolution Hierarchy
 - [[Recursive Name Server]]
+- [[Root Name Server]]
+- [[Top Level Domain Server]]
+- [[Authoritative Name Server]]
