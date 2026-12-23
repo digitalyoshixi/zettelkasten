@@ -82,3 +82,9 @@ if (hSnapshot == INVALID_HANDLE_VALUE)
 	3. `cntThreads` : # of threads
 	4. `czExeFile` : executable filename associated with current process
 4. [[OpenProcess()]] is used to open the process
+# Example 3 (EnumProcess)
+1. Call [[EnumProcess()]]
+2. For each process:
+	1. [[OpenProcess()]]
+	2. [[EnumProcessModules()]] and get the first module (the process's PE entry)
+	3. [[GetModuleBaseName()]] and get the name of the process' PE entry

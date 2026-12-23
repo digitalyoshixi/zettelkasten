@@ -2,6 +2,8 @@
 tags:
   - security
 ---
+# Outparam
+- Functions that are all out parameters.
 # UDS
 - Reng challenge that sets up [[Socket|Unix Domain Socket]] for gRPC IPC.
 # Death
