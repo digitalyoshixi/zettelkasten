@@ -2,6 +2,8 @@
 tags:
   - javascript
   - programming
+aliases:
+  - JS
 ---
 A programming language used in [[Webapp|Webapps]] promoted for its:
 - Adaptability
