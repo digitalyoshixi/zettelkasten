@@ -38,6 +38,8 @@ aliases:
 - [[NTLM Reflection]]
 ### [[Man-In-The-Middle|MITM]]
 - [[SMB Relay Attack]]
+### Persistence
+- [[COM Hijacking]]
 # Tools
 - [[impacket secretsdump]]
 - [[crackmapexec]]
