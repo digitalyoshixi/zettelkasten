@@ -8,6 +8,8 @@ Components part of the [[Document Object Model|DOM]] that can't be referenced by
 - [[Cascading Style Sheet|CSS]]
 - [[JavaScript]]
 ![[Shadow DOM-20261227015958058.webp]]
+Also allows for custom data in:
+- [[innerHTML]]
 # Example
 ```js
 <div>
