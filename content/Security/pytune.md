@@ -1,6 +1,7 @@
 ---
 tags:
   - cloud
+  - security
 ---
 A tool to abuse [[Entra ID]] device registration allowing [[Microsoft Intune]] access.
 # Join Entra

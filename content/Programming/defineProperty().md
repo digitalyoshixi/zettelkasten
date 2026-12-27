@@ -1,6 +1,7 @@
 ---
 tags:
   - javascript
+  - programming
 ---
 Defining properties on [[JSON|Javascript Object]] that have specific access modifiers.
 ```js

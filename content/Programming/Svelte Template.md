@@ -14,3 +14,8 @@ A templating language for [[Svelte Component]].
 	<p> Hello {character}</p>
 {/each}
 ```
+# Templates
+- [[Svelte Template Conditional]]
+- [[Svelte Template Each]]
+- [[Svelte Snippet]]
+- [[Svelte Render]]

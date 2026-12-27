@@ -1,6 +1,7 @@
 ---
 tags:
   - javascript
+aliases:
 ---
 If you have a object with keys and values, you can destructure it into several key = value variables.
 # Example

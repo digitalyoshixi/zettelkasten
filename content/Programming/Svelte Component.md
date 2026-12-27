@@ -3,6 +3,8 @@ tags:
   - web
   - programming
   - svelte
+aliases:
+  - .svelte
 ---
 Each component can include:
 - [[JavaScript]]

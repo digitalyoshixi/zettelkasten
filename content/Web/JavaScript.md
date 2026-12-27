@@ -28,12 +28,14 @@ A programming language used in [[Webapp|Webapps]] promoted for its:
 - [[Document Object Model|DOM]]
 - [[Javascript Fetch]]
 - [[Javascript Destructuring]]
+- [[Javascript Rest Parameter]]
 - [[Javascript Local Storage]]
 - [[Javascript Equivalences]]
 - [[Javascript Base64]]
 - [[Javascript map]]
 - [[Javascript apply]]
 - [[Javascript reduce]]
+### Extra
 - [[Javascript Template String]]
 - [[Javascript Path]]
 # Boilerplate

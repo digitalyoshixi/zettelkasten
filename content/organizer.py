@@ -1,3 +1,4 @@
+# python version 3.12.4
 import os
 import glob
 import shutil
@@ -97,3 +98,5 @@ for f in files:
                     move_all_to_dir(fnames[0], "./Biology/")
                 elif ("psychology" in tags):
                     move_all_to_dir(fnames[0], "./Biology/")
+                elif ("cloud" in tags):
+                    move_all_to_dir(fnames[0], "./Web/")
