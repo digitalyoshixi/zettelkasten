@@ -17,4 +17,5 @@ A web framework that compiles svelte artifacts into [[JavaScript]]
 - [[Svelte Snippet]]
 - [[Svelte Render]]
 # Libraries
+- [[Sveltekit]]
 - [[Zag]]
