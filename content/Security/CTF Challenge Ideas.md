@@ -2,6 +2,10 @@
 tags:
   - security
 ---
+# Shadow Clone
+- https://ctftime.org/writeup/32303
+# Proxier
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy prototype pollution
 # Outparam
 - Functions that are all out parameters.
 # UDS

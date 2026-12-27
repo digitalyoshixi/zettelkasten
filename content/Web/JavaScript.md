@@ -38,6 +38,7 @@ A programming language used in [[Webapp|Webapps]] promoted for its:
 ### Extra
 - [[Javascript Template String]]
 - [[Javascript Path]]
+- [[Javascript Proxy]]
 # Boilerplate
 ```js
 const apiUrl = "https://jsonplaceholder.typicode.com/users/1"; 
