@@ -35,7 +35,9 @@ A programming language used in [[Webapp|Webapps]] promoted for its:
 - [[Javascript map]]
 - [[Javascript apply]]
 - [[Javascript reduce]]
+- [[Javascript import]]
 ### Extra
+- [[Blob URL]]
 - [[Javascript Template String]]
 - [[Javascript Path]]
 - [[Javascript Proxy]]

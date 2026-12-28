@@ -1,6 +1,8 @@
 ---
 tags:
   - javascript
+aliases:
+  - fetch
 ---
 A way to send requests using [[JavaScript]].
 # Sending JSON Data
