@@ -11,3 +11,4 @@ Powerful customizable fork of vim
 - [[Lazy Nvim]]
 - [[Luasnips]]
 - [[Nvim LSP]]
+- [[Neovim Run Command for File]]
