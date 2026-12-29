@@ -2,7 +2,9 @@
 tags:
   - security
 ---
-# Shadow Clone
+# Umbra Finch
+- https://www.forbes.com/sites/maryroeloffs/2026/12/29/anthropic-shuts-down-claude-tracking-tool-after-users-cancel-subscriptions/
+# Shadow
 - https://ctftime.org/writeup/32303
 # Proxier
 - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy prototype pollution
