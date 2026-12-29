@@ -74,4 +74,5 @@ $$
 ```
 # Concepts
 - [[Latex Font Sizes]]
+- [[Latex Custom Command]]
 - [[pdflatex]]
