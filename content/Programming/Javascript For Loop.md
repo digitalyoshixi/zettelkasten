@@ -12,3 +12,7 @@ for (let i = 0; i < len; i++) {
   text += cars[i];
 }
 ```
+# For Each Loop
+```js
+array.forEach((element) => console.log(element));
+```
