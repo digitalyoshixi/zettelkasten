@@ -14,3 +14,7 @@ To get more sizes use the package:
 ```latex
 \usepackage[fontsize=26pt]{fontsize}
 ```
+Font size for specific paragraph:
+```latex
+
+```
