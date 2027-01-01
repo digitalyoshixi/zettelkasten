@@ -64,3 +64,4 @@ width : 100%
 - [[CSS Flexbox]]
 - [[CSS Fully Covering Screen]]
 - [[CSS Grid]]
+- [[CSS Halftone Background]]

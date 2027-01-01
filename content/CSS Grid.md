@@ -10,6 +10,7 @@ tags:
   grid-template-rows: repeat(3, 100px);
   grid-auto-flow: column;
   gap: 1rem;
+  align-content: start;
 }
 ```
 # Horizontal Grid
