@@ -7,7 +7,11 @@ aliases:
 ---
 Can be used to install different versions of [[NodeJS]].
 # Installation
-`curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.37.2/install.sh | bash`
+```
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.5/install.sh | bash
+```
 # Install NodeJS
-`nvm install 12.16.3`
+```
+nvm install 12.16.3
+```
 installs node version 12.16.3

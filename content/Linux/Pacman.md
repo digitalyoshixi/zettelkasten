@@ -20,3 +20,7 @@ pacman -Sc
 ```
 pacman -Ql pkgname
 ```
+# View Package Dependencies
+```
+pacman -Qi nodejs-lts-iron
+```
